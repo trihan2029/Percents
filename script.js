@@ -1,6 +1,6 @@
 // ================= CONFIG =================
-const totalQuestions = 50;
-const timePerQuestion = 180;
+const totalQuestions = 98;
+const timePerQuestion = 90;
 let remainingTime = totalQuestions * timePerQuestion;
 
 // ================= STATE =================
